@@ -1,0 +1,26 @@
+text,category
+I was charged twice for the same order,billing
+Please explain this charge on my invoice,billing
+My payment was declined at checkout,billing
+I need a refund for my recent purchase,billing
+The invoice total is incorrect,billing
+I cannot log in to my account,account_access
+I forgot my password and need to reset it,account_access
+My account is locked after too many attempts,account_access
+The verification code is not arriving,account_access
+Please help me change my email address,account_access
+Where is my order and when will it arrive,shipping
+My package has not arrived yet,shipping
+The tracking link shows no movement,shipping
+I received the wrong delivery address,shipping
+Can you tell me the shipping cost,shipping
+The app crashes whenever I open it,technical
+The website shows an error when I upload a file,technical
+Notifications are not working,technical
+The page is loading very slowly,technical
+I cannot connect the integration to your service,technical
+I would like to cancel my subscription,cancellation
+Please close my account and stop future renewals,cancellation
+How do I cancel the premium plan,cancellation
+I no longer need the service and want to cancel,cancellation
+Stop my monthly subscription,cancellation
